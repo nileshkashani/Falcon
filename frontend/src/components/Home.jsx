@@ -32,6 +32,7 @@ const Home = () => {
     setNotification({ type, message });
     setTimeout(() => setNotification(null), 3000);
   };
+
   useEffect(() => {
     setLoading(true);
 

@@ -105,7 +105,7 @@ public class CartItemService {
 
         CartItem cartItem = cartItemOpt.get();
 
-        if (cartItem.getUser().getId().intValue() != userId) {
+        if (!cartItem.getUser().getId().equals(userId)) {
             return "You can only remove your own cart items";
         }
 

@@ -43,8 +43,6 @@ public class OtpService {
         String otp = generateOtp();
         otpStorage.put(normalizeKey(email), otp);
 
-        System.out.println("Sending OTP: " + otp + " to email: " + email);
-        System.out.println("OTP stored: " + otpStorage.get(normalizeKey(email)));
 
         try {
             SimpleMailMessage message = new SimpleMailMessage();
